@@ -1,0 +1,13 @@
+{
+  "name": "cp-coach",
+  "displayName": "算竞刷题助手 (CP Coach)",
+  "version": "1.2.0",
+  "author": "miku394046",
+  "repository": "https://github.com/miku394046/antigravity-cp-coach",
+  "description": "面向算法竞赛全难度（不限黄/绿/蓝/紫/黑）的防放弃刷题与科学二刷助手：按会话隔离、支持发链接开题与自定锁时、桌面置顶可暂停悬浮倒计时、15 分钟物理硬锁、验假反例 Hack 豁免，以及基于穿插学习 + FSRS 动态间隔 + 费曼魔改考的防剧透盲抽二刷系统。",
+  "suggestedPrompts": [
+    "https://www.luogu.com.cn/problem/P3406 我开始刷这题了",
+    "盲抽二刷",
+    "!cp review"
+  ]
+}
